@@ -145,6 +145,15 @@ nav .page-nav a:hover::after{
     transform: scaleX(1) scaleY(1);
 }
 
+/* Logo Animation */
+nav .social-handle a:hover{
+    background-color: transparent;
+    box-shadow: none;
+    color: #e6e6e6;
+    font-size: 40px;
+    transition: 0.5s ease-out;
+}
+
 /* DESCRIPTION SECTION STYLES */
 
 .chapter {
@@ -240,6 +249,9 @@ footer {
     text-decoration: none;
     margin-right: 11px;
 }
+
+
+
 
 /* RESPONSIVENESS  1 */
 @media screen and (max-width: 768px) {
